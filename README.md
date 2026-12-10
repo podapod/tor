@@ -1,5 +1,5 @@
-[aguslr/docker-tor][1]
-======================
+[podapod/tor][1]
+================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/tor)](https://hub.docker.com/r/aguslr/tor) [![image-size](https://img.shields.io/docker/image-size/aguslr/tor/latest)](https://hub.docker.com/r/aguslr/tor)
 
@@ -36,14 +36,14 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-tor.git
+       git clone https://github.com/podapod/tor.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-tor && docker-compose up --build -d
+       cd tor && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-tor
+[1]: https://github.com/podapod/tor
 [2]: https://torproject.org/
 [3]: https://web.archive.org/web/https://www.stupidproxy.com/how-to-use-proxy/
